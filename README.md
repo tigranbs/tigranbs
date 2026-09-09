@@ -16,9 +16,6 @@ I care about one thing: turning technically hard problems into usable systems th
 - **Sayna** — unified real-time voice layer for AI agents (STT/TTS + WebSocket/REST)  
   <https://github.com/SaynaAI/sayna>
 
-- **McGravity** — fast TUI for AI-assisted coding (plan → execute → review loop)  
-  <https://github.com/tigranbs/mcgravity>
-
 - **TreeScale** — distributed event/data delivery architecture in Rust  
   <https://github.com/treescale/treescale>
 
